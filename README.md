@@ -148,16 +148,47 @@ Then delete `Alibaba.key` and set new magic words the next time you seal the cav
 | `Control Panel.{21EC2020-...}` | Your cave, when the rock is sealed. It's hidden and disguised. |
 | `Alibaba.key` | Hidden. A fingerprint of your magic words, not the words themselves. **Keep it next to the script.** |
 
-### Questions
+### Troubleshooting
 
-**I moved the script and now it says the magic words are lost.**
-Move `Alibaba.key` along with it. The cave, the script and the key must stay in the same folder.
+<details>
+<summary><b>I moved the script, and now it says the magic words are lost</b></summary>
+<br>
 
-**It says "The rock will not move."**
-A file or Explorer window inside the cave is still open. Close it and try again.
+Move `Alibaba.key` along with it. The script, the key and the cave must always stay in the same folder.
 
-**It says "Another cave named Cave already stands here."**
-A normal folder called `Cave` is in the way while your sealed cave is hidden. Rename or move that folder first.
+</details>
+
+<details>
+<summary><b>It says "The rock will not move"</b></summary>
+<br>
+
+A file or File Explorer window inside the cave is still open. Close it, then choose **Close, Sesame!** again.
+
+</details>
+
+<details>
+<summary><b>It says "Another cave named Cave already stands here"</b></summary>
+<br>
+
+A normal folder called `Cave` is in the way while your sealed cave is hidden. Rename or move that folder, then open your cave.
+
+</details>
+
+<details>
+<summary><b>The frames look like plain <code>+</code> and <code>-</code> characters</b></summary>
+<br>
+
+You're in the older console window. Run Alibaba from **Windows Terminal** to get the rounded frames and symbols. It works the same either way.
+
+</details>
+
+<details>
+<summary><b>Can I have more than one cave?</b></summary>
+<br>
+
+Yes. Put a copy of `Alibaba.bat` in another folder. Each folder gets its own cave and its own magic words.
+
+</details>
 
 ---
 

@@ -1,0 +1,3 @@
+# Keep Windows line endings in the batch file exactly as committed,
+# so raw downloads and ZIPs run correctly.
+*.bat -text

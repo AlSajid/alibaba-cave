@@ -1,12 +1,12 @@
 <div align="center">
 
 ```
-           ___________
-        __/  .  :  .  \__
-       /  :    ___    :  \
-      |  .    |###|    .  |
-      |  .    |###|    .  |
-   ~~~|_______|###|_______|~~~
+        ___________        
+     __/  .  :  .  \__     
+    /  :    ___    :  \    
+   |  .    |###|    .  |   
+   |  .    |###|    .  |   
+~~~|_______|###|_______|~~~
 ```
 
 # Alibaba &mdash; the cave of the forty thieves
@@ -165,13 +165,8 @@ A normal folder called `Cave` is in the way while your sealed cave is hidden. Re
 
 Alibaba **hides** your cave. It does **not encrypt** it. Anyone who knows the trick can roll
 the rock aside with the two commands above. It's a fun bit of Arabian Nights magic, so
-please don't use it for anything that truly needs protecting.
-
-For real security, use:
-
-- **7-Zip**: an archive with a password and AES-256 encryption
-- **[Cryptomator](https://cryptomator.org/)** or **[VeraCrypt](https://veracrypt.fr/)**: encrypted folders and drives
-- **BitLocker**: built into Windows Pro
+please don't use it for anything that truly needs protecting. For that, use proper
+encryption.
 
 ---
 
